@@ -1,0 +1,14 @@
+[
+    {
+        "relation": [
+            "delegate_permission/common.handle_all_urls"
+        ],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "app.bushidoka.mobile.application.debug",
+            "sha256_cert_fingerprints": [
+                "E6:73:3D:DD:05:DB:9E:C9:A7:60:BF:38:74:33:89:BB:51:1B:FF:FE:8D:A5:DB:E3:F7:F2:6A:66:06:D0:30:25"
+            ]
+        }
+    }
+]
